@@ -1,4 +1,5 @@
-This list of parameters is what you see when you launch the program with invalid commandline arguments.
+This list of parameters is what you see when you launch the program with invalid commandline arguments.  
+See [this page](https://github.com/ShrineFox/RSTBPatcher/wiki/Using-Parameters) for additional information and usage examples.
 
 ```
 RSTBPatcher <option> <args>
