@@ -1,4 +1,4 @@
-Open with the command prompt and use the following parameters to add/remove entries to either the CRC32 Table or Named Table.  
+Open with the command prompt and use the following [parameters](https://github.com/ShrineFox/RSTBPatcher/wiki/List-of-Parameters) to add/remove entries to either the CRC32 Table or Named Table.  
 
 # Input & Output Files
 ```
